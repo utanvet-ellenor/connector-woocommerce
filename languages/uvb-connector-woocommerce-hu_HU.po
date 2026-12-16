@@ -13,13 +13,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.4.2\n"
 "X-Domain: uvb-connector-woocommerce\n"
+"X-Generator: Poedit 3.4.2\n"
 
 #. Plugin Name of the plugin
 #. Author of the plugin
-#: admin/class-uvb-connector-woocommerce-settings.php:29
-#: admin/class-uvb-connector-woocommerce-settings.php:30
+#: admin/class-uvb-connector-woocommerce-settings.php:19
+#: admin/class-uvb-connector-woocommerce-settings.php:20
 msgid "ProteCOD"
 msgstr "Utánvét Ellenőr"
 
@@ -32,11 +32,11 @@ msgstr "https://utanvet-ellenor.hu"
 msgid "🚨 Kiszállításokat szűrünk és védünk."
 msgstr "🚨 Kiszállításokat szűrünk és védünk."
 
-#: admin/class-uvb-connector-woocommerce-settings.php:49
+#: admin/class-uvb-connector-woocommerce-settings.php:36
 msgid "ProteCOD Settings"
 msgstr "Utánvét Ellenőr beállítások"
 
-#: admin/class-uvb-connector-woocommerce-admin.php:114
+#: admin/class-uvb-connector-woocommerce-admin.php:46
 msgid "ProteCOD status"
 msgstr "Utánvét Ellenőr státusz"
 
@@ -48,110 +48,123 @@ msgstr "Az Utánvét Ellenőr API-lekérés sikertelen."
 msgid "ProteCOD API connection recovered."
 msgstr "Az Utánvét Ellenőr API-kapcsolat helyreállt."
 
-#: public/class-uvb-connector-woocommerce-public.php:99
+#: public/class-uvb-connector-woocommerce-public.php:54
 msgid "[ProteCOD] Checking..."
 msgstr "[Utánvét Ellenőr] Ellenőrzés..."
 
-#: public/class-uvb-connector-woocommerce-public.php:100
+#: public/class-uvb-connector-woocommerce-public.php:55
 msgid "[ProteCOD] Done!"
 msgstr "[Utánvét Ellenőr] Kész!"
 
-#: admin/class-uvb-connector-woocommerce-settings.php:68
+#: admin/class-uvb-connector-woocommerce-settings.php:59
 msgid "API settings"
 msgstr "API beállítások"
 
-#: admin/class-uvb-connector-woocommerce-settings.php:75
+#: admin/class-uvb-connector-woocommerce-settings.php:66
 msgid "Sandbox mode"
 msgstr "Teszt üzemmód"
 
-#: admin/class-uvb-connector-woocommerce-settings.php:83
+#: admin/class-uvb-connector-woocommerce-settings.php:74
 msgid "Public API Key"
 msgstr "Nyilvános API kulcs"
 
-#: admin/class-uvb-connector-woocommerce-settings.php:91
+#: admin/class-uvb-connector-woocommerce-settings.php:82
 msgid "Private API Key"
 msgstr "Titkos API kulcs"
 
-#: admin/class-uvb-connector-woocommerce-settings.php:99
+#: admin/class-uvb-connector-woocommerce-settings.php:90
 msgid "Reputation threshold"
 msgstr "Küszöbérték"
 
-#: admin/class-uvb-connector-woocommerce-settings.php:107
+#: admin/class-uvb-connector-woocommerce-settings.php:98
 msgid "Payment methods to hide"
 msgstr "Elrejtendő fizetési módok"
 
-#: admin/class-uvb-connector-woocommerce-settings.php:115
+#: admin/class-uvb-connector-woocommerce-settings.php:225
 msgid "These payment methods are hidden if the customer has failed the check."
-msgstr "Ezek a fizetési módok eltűnnek, ha a vásárló nem ment át az ellenőrzésen."
+msgstr ""
+"Ezek a fizetési módok eltűnnek, ha a vásárló nem ment át az ellenőrzésen."
 
-#: admin/class-uvb-connector-woocommerce-settings.php:115
+#: admin/class-uvb-connector-woocommerce-settings.php:106
 msgid "Fallback payment methods"
 msgstr "Tartalék fizetési módok"
 
-#: admin/class-uvb-connector-woocommerce-settings.php:115
-msgid "These payment methods are shown only if the customer has failed the check."
-msgstr "Ezek a fizetési módok csak akkor jelennek meg, ha a vásárló nem ment át az ellenőrzésen."
+#: admin/class-uvb-connector-woocommerce-settings.php:233
+msgid ""
+"These payment methods are shown only if the customer has failed the check."
+msgstr ""
+"Ezek a fizetési módok csak akkor jelennek meg, ha a vásárló nem ment át az "
+"ellenőrzésen."
 
-#: public/class-uvb-connector-woocommerce-public.php:164
-#: public/class-uvb-connector-woocommerce-public.php:198
-msgid "The selected payment method is not available. Please choose another one."
+#: public/class-uvb-connector-woocommerce-public.php:256
+msgid ""
+"The selected payment method is not available. Please choose another one."
 msgstr "A kiválasztott fizetési mód nem érhető el. Kérjük, válasszon másikat."
 
-#: admin/class-uvb-connector-woocommerce-settings.php:159
+#: admin/class-uvb-connector-woocommerce-settings.php:157
 msgid "Enter your API keys and set your preferences. "
 msgstr "Állítsd be az API kulcsaidat. "
 
-#: admin/class-uvb-connector-woocommerce-settings.php:182
+#: admin/class-uvb-connector-woocommerce-settings.php:186
 msgid ""
-"<p><em>Depending on this setting the plugin will use the production or sandbox environment of "
-"ProteCOD. <strong>Please make sure this is set up correctly.</strong></em></p>"
+"<p><em>Depending on this setting the plugin will use the production or "
+"sandbox environment of ProteCOD. <strong>Please make sure this is set up "
+"correctly.</strong></em></p>"
 msgstr ""
-"<p><em>A beállításoktól függően ez a plugin az Utánvét Ellenőr éles vagy teszt környezetét "
-"fogja használni. <strong>Fontos, hogy ez helyesen legyen beállítva.</strong></em></p>"
+"<p><em>A beállításoktól függően ez a plugin az Utánvét Ellenőr éles vagy "
+"teszt környezetét fogja használni. <strong>Fontos, hogy ez helyesen legyen "
+"beállítva.</strong></em></p>"
 
-#: admin/class-uvb-connector-woocommerce-settings.php:217
+#: admin/class-uvb-connector-woocommerce-settings.php:218
 msgid ""
-"<p><em>Calculated with the following formula: <code>(good-bad) / all</code>, so a 0.5 "
-"reputation can mean 6 successful and 2 rejected deliveries.</em></p>"
+"<p><em>Calculated with the following formula: <code>(good-bad) / all</code>,"
+" so a 0.5 reputation can mean 6 successful and 2 rejected "
+"deliveries.</em></p>"
 msgstr ""
-"<p><em>A következő képlettel számolva: <code>(jó - rossz) / összes</code>, vagyis egy 0.5-es "
-"reputáció pl. 6 sikeres és 2 át nem vett rendelést jelenthet.</em></p>"
+"<p><em>A következő képlettel számolva: <code>(jó - rossz) / összes</code>, "
+"vagyis egy 0.5-es reputáció pl. 6 sikeres és 2 át nem vett rendelést "
+"jelenthet.</em></p>"
 
-#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:28
+#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:10
 msgid "Refused delivery"
 msgstr "Át nem vett csomag"
 
-#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:29
+#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:11
 msgid "This email is sent to customers when a delivery is marked as refused."
-msgstr "Ez az e-mail akkor kerül elküldésre a vásárlónak, amikor a csomagot át nem vettként rögzítik."
+msgstr ""
+"Ez az e-mail akkor kerül elküldésre a vásárlónak, amikor a csomagot át nem "
+"vettként rögzítik."
 
-#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:64
+#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:36
 msgid "[{site_title}]: Delivery for order #{order_number} was refused"
 msgstr "[{site_title}]: Át nem vett csomag – #{order_number}"
 
-#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:73
+#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:40
 msgid "Refused delivery: #{order_number}"
 msgstr "Át nem vett csomag: #{order_number}"
 
-#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:82
+#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:44
 msgid "Please contact us to resolve this matter."
 msgstr "A helyzet rendezéséhez kérjük, vegye fel velünk a kapcsolatot."
 
 #. translators: %s: Order number.
-#: templates/emails/customer-uvb-flagged.php:25
-#: templates/emails/plain/customer-uvb-flagged.php:21
+#: templates/emails/customer-uvb-flagged.php:17
+#: templates/emails/plain/customer-uvb-flagged.php:16
 #, php-format
-msgid "The delivery of order #%s was recorded as refused in the ProteCOD system."
+msgid ""
+"The delivery of order #%s was recorded as refused in the ProteCOD system."
 msgstr ""
-"A(z) #%s számú rendeléshez tartozó csomagot át nem vettként rögzítettük az Utánvét Ellenőr "
-"rendszerében."
+"A(z) #%s számú rendeléshez tartozó csomagot át nem vettként rögzítettük az "
+"Utánvét Ellenőr rendszerében."
 
 #: Possible value of reason
 msgid "Test hash was used."
 msgstr "Teszt e-mail cím."
 
 #: Possible value of reason
-msgid "Run out of request quota for current billing period, upgrade your subscription to resolve!"
+msgid ""
+"Run out of request quota for current billing period, upgrade your "
+"subscription to resolve!"
 msgstr "Kimerült a csomagod!"
 
 #: Possible value of reason
@@ -177,3 +190,235 @@ msgstr "A vásárló reputációja nem érte el a beállított küszöbértéket
 #: Possible value of reason
 msgid "Signals found, checks passed."
 msgstr "Ellenőrzés sikeres, rendben."
+
+#: templates/checkout-notice.php:22
+msgid "Cash on delivery and your data"
+msgstr "Utánvétes fizetés és adatkezelés"
+
+#: templates/checkout-notice.php:23
+msgid "Close information"
+msgstr "Tájékoztató bezárása"
+
+#: templates/checkout-notice.php:51
+msgid "The links open in a new tab, so you can continue your order here."
+msgstr "A linkek új lapon nyílnak meg, így itt folytathatod a rendelést."
+
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:137
+msgid "Our shop’s privacy notice"
+msgstr "Webáruházunk adatkezelési tájékoztatója"
+
+#. translators: %s: service brand name.
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:142
+#, php-format
+msgid "%s privacy notice"
+msgstr "%s adatkezelési tájékoztató"
+
+#. translators: %s: service brand name.
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:147
+#, php-format
+msgid "%s privacy center"
+msgstr "%s adatvédelmi központ"
+
+#: admin/class-uvb-connector-woocommerce-settings.php:114
+msgid "Checkout privacy notice"
+msgstr "Adatkezelési tájékoztatás a pénztárban"
+
+#: templates/checkout-notice.php:16
+msgid "Details"
+msgstr "Részletek"
+
+#: admin/class-uvb-connector-woocommerce-settings.php:121
+msgid "Display notice"
+msgstr "Értesítés megjelenítése"
+
+#: admin/class-uvb-connector-woocommerce-settings.php:166
+msgid "Show the privacy badge at checkout"
+msgstr "Adatkezelési badge megjelenítése a pénztárban"
+
+#: admin/class-uvb-connector-woocommerce-settings.php:169
+msgid ""
+"Disabled by default. Turn it on to display the notice at checkout. Customer "
+"checks remain active."
+msgstr ""
+"Alapértelmezetten kikapcsolva. A pénztári tájékoztató megjelenítéséhez "
+"kapcsold be. A vásárlók ellenőrzése továbbra is működik."
+
+#: templates/checkout-notice.php:13
+msgid ""
+"Cash on delivery availability is assessed automatically using parcel "
+"collection reports from partner shops."
+msgstr ""
+"Az utánvét elérhetőségét a csatlakozott webáruházak korábbi csomagátvételi "
+"visszajelzései alapján, automatizáltan értékeljük."
+
+#: templates/checkout-notice.php:25
+msgid ""
+"Before you place your order, we send your email address and, when available,"
+" your phone number, country code, postal code and the two address lines of "
+"your delivery address to ProteCOD, operated by Utánvét Ellenőr Kft. If you "
+"use your billing address for delivery, we use those address details. Your "
+"name, city and payment card details are not part of this check."
+msgstr ""
+"Már a rendelés leadása előtt továbbítjuk az e-mail-címedet, valamint a "
+"rendelkezésre álló telefonszámot, országkódot, irányítószámot és a "
+"szállítási cím két címmezőjét az Utánvét Ellenőr Kft. által üzemeltetett "
+"Utánvét Ellenőrnek. Ha a számlázási címedre kéred a csomagot, az ott "
+"megadott címadatokat használjuk. A nevedet, a település nevét és a "
+"bankkártyaadataidat ez az ellenőrzés nem továbbítja."
+
+#: templates/checkout-notice.php:27
+msgid ""
+"The service uses reports of collected and uncollected parcels from this and "
+"other partner shops. This automated assessment is profiling. The following "
+"results help our shop determine the available payment methods:"
+msgstr ""
+"A szolgáltatás az itt és más csatlakozott webáruházakban átvett és át nem "
+"vett csomagokról kapott visszajelzéseket használja. Ez az automatizált "
+"értékelés profilalkotásnak minősül. Az alábbi eredmények segítik "
+"webáruházunkat a fizetési módok meghatározásában:"
+
+#: templates/checkout-notice.php:29
+msgid "Collected parcels"
+msgstr "Átvett csomagok"
+
+#: templates/checkout-notice.php:30
+msgid "The number of reported successful deliveries."
+msgstr "A visszajelzésekben szereplő sikeres csomagátvételek száma."
+
+#: templates/checkout-notice.php:31
+msgid "Uncollected parcels"
+msgstr "Át nem vett csomagok"
+
+#: templates/checkout-notice.php:32
+msgid "The number of reported unsuccessful deliveries."
+msgstr "A visszajelzésekben szereplő sikertelen csomagátvételek száma."
+
+#: templates/checkout-notice.php:33
+msgid "Calculated reliability"
+msgstr "Számított megbízhatóság"
+
+#: templates/checkout-notice.php:34
+msgid ""
+"A value between −1 and +1: collected parcels minus uncollected parcels, "
+"divided by all reported parcels. A higher value means a higher share of "
+"successful collections."
+msgstr ""
+"−1 és +1 közötti érték: az átvett csomagok számából kivonjuk az át nem vett "
+"csomagok számát, majd elosztjuk az összes visszajelzett csomag számával. A "
+"magasabb érték nagyobb átvételi arányt jelent."
+
+#: templates/checkout-notice.php:35
+msgid "Restriction recommendation"
+msgstr "Korlátozási javaslat"
+
+#: templates/checkout-notice.php:36
+msgid ""
+"A yes/no result indicating whether cash on delivery should be restricted "
+"under the assessment rules and the threshold set by our shop. Our shop "
+"decides which payment methods to offer."
+msgstr ""
+"Igen/nem jelzés arról, hogy az ellenőrzési feltételek és a webáruházunk "
+"által megadott küszöbérték alapján javasolt-e az utánvét korlátozása. Az "
+"elérhető fizetési módokról webáruházunk dönt."
+
+#: templates/checkout-notice.php:37
+msgid "Reason for the result"
+msgstr "Az eredmény indoka"
+
+#: templates/checkout-notice.php:38
+msgid ""
+"Explains the assessment or a technical result, such as a score below the "
+"threshold, no previous reports or an email address check. No history or a "
+"technical failure does not mean an uncollected parcel."
+msgstr ""
+"Megmagyarázza az értékelést vagy a technikai eredményt: például a "
+"küszöbérték alatti pontszámot, a korábbi visszajelzések hiányát vagy az "
+"e-mail-cím ellenőrzését. Az előzmények hiánya és a technikai hiba nem jelent"
+" át nem vett csomagot."
+
+#: templates/checkout-notice.php:40
+msgid ""
+"Depending on this result and our payment terms, cash on delivery may be "
+"unavailable; you can continue with another available payment method. This is"
+" not a creditworthiness assessment and does not by itself establish "
+"misconduct."
+msgstr ""
+"Az eredmény és fizetési feltételeink alapján előfordulhat, hogy az utánvét "
+"nem lesz választható; a rendelést más elérhető fizetési móddal folytathatod."
+" Az értékelés nem hitelképességi vizsgálat, és önmagában nem bizonyít "
+"felróható magatartást."
+
+#: templates/checkout-notice.php:41
+msgid ""
+"Our shop operator, identified in our linked privacy notice, and Utánvét "
+"Ellenőr Kft. act as joint controllers for this processing."
+msgstr ""
+"Ebben az adatkezelésben webáruházunk üzemeltetője és az Utánvét Ellenőr Kft."
+" közös adatkezelőként vesz részt. Az üzemeltető pontos adatait webáruházunk "
+"alább hivatkozott adatkezelési tájékoztatójában találod."
+
+#: templates/checkout-notice.php:42
+msgid ""
+"Under the joint controllership arrangement, our shop informs you, supplies "
+"the checkout and delivery outcome data, sets its payment rules and handles "
+"requests for a human review of its decision. Utánvét Ellenőr Kft. operates "
+"the central database, calculates the assessment and investigates or corrects"
+" the data it holds. We cooperate in handling requests; you may exercise your"
+" data protection rights with either controller."
+msgstr ""
+"A közös adatkezelői megállapodás szerint webáruházunk tájékoztat téged, "
+"továbbítja a vásárlási és csomagátvételi adatokat, meghatározza a fizetési "
+"feltételeit, és elvégzi a saját döntésének kért emberi felülvizsgálatát. Az "
+"Utánvét Ellenőr Kft. működteti a központi adatbázist, elkészíti az "
+"értékelést, valamint kivizsgálja és szükség esetén helyesbíti az általa "
+"kezelt adatokat. A kérelmek intézésében együttműködünk; adatvédelmi jogaidat"
+" bármelyik adatkezelőnél gyakorolhatod."
+
+#: templates/checkout-notice.php:43
+msgid ""
+"The legal basis is our legitimate interest in reducing the costs and risks "
+"of uncollected cash on delivery parcels. You can object to this processing, "
+"request correction of inaccurate data and ask for a human review of the "
+"assessment or payment restriction."
+msgstr ""
+"Az adatkezelés jogalapja az át nem vett utánvétes csomagokból eredő "
+"költségek és kockázatok csökkentéséhez fűződő jogos érdekünk. Tiltakozhatsz "
+"az adatkezelés ellen, kérheted a pontatlan adatok helyesbítését, valamint az"
+" értékelés vagy a fizetési korlátozás emberi felülvizsgálatát."
+
+#: templates/checkout-notice.php:44
+msgid ""
+"To request a human review, contact our customer service using the link "
+"below. Include the email address used at checkout, your order number if you "
+"have one, and explain what you dispute. A member of staff with authority to "
+"change the decision will review your circumstances."
+msgstr ""
+"Emberi felülvizsgálatot az alábbi ügyfélszolgálati elérhetőségen kérhetsz. "
+"Add meg a vásárlásnál használt e-mail-címedet, a rendelés számát, ha már "
+"van, és írd le, mit vitatsz. A körülményeidet olyan munkatárs vizsgálja meg,"
+" aki jogosult a döntés módosítására."
+
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:132
+msgid "Customer service: request a human review"
+msgstr "Ügyfélszolgálat: emberi felülvizsgálat kérése"
+
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:133
+msgid "Customer service contact details in our privacy notice"
+msgstr "Ügyfélszolgálati elérhetőségek az adatkezelési tájékoztatónkban"
+
+#: templates/checkout-notice.php:26
+msgid ""
+"After delivery, we also report whether the parcel was collected, together "
+"with the order identifier and the customer and address details listed above."
+msgstr ""
+"A kézbesítés után a csomag átvételéről vagy át nem vételéről is "
+"visszajelzést küldünk, a rendelés azonosítójával és a fent felsorolt "
+"vásárlói és címadatokkal együtt."
+
+#: admin/class-uvb-connector-woocommerce-settings.php:172
+msgid ""
+"The notice automatically uses your WordPress privacy policy page and "
+"WooCommerce email contact settings."
+msgstr ""
+"A tájékoztató automatikusan a WordPressben megadott adatkezelési oldalt és a"
+" WooCommerce e-mail-beállításait használja."

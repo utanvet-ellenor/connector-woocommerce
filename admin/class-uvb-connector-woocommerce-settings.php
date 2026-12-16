@@ -108,6 +108,21 @@ class UVBConnectorWooCommerce_Settings
             'uvb-connector-woocommerce-admin',
             'uvb_connector_woocommerce_section_id'
         );
+
+        add_settings_section(
+            'uvb_connector_woocommerce_checkout_notice',
+            __('Checkout privacy notice', 'uvb-connector-woocommerce'),
+            '__return_false',
+            'uvb-connector-woocommerce-admin'
+        );
+
+        add_settings_field(
+            'checkout_notice_enabled',
+            __('Display notice', 'uvb-connector-woocommerce'),
+            [$this, 'checkoutNoticeEnabledCallback'],
+            'uvb-connector-woocommerce-admin',
+            'uvb_connector_woocommerce_checkout_notice'
+        );
     }
 
     public function sanitize( $input )
@@ -132,12 +147,30 @@ class UVBConnectorWooCommerce_Settings
         if( isset( $input['fallback_payment_methods'] ) )
             $input_array['fallback_payment_methods'] = $input['fallback_payment_methods'] ?? [];
 
+        $input_array['checkout_notice_enabled'] = filter_var($input['checkout_notice_enabled'] ?? false, FILTER_VALIDATE_BOOLEAN);
+
         return $input_array;
     }
 
     public function printSectionInfo()
     {
         _e('Enter your API keys and set your preferences. ', 'uvb-connector-woocommerce');
+    }
+
+    public function checkoutNoticeEnabledCallback(): void
+    {
+        echo '<input type="hidden" name="uvb_connector_woocommerce_options[checkout_notice_enabled]" value="0" />';
+        printf(
+            '<label for="checkout_notice_enabled"><input type="checkbox" id="checkout_notice_enabled" name="uvb_connector_woocommerce_options[checkout_notice_enabled]" value="1" %s /> %s</label>',
+            checked($this->options['checkout_notice_enabled'] ?? false, true, false),
+            esc_html__('Show the privacy badge at checkout', 'uvb-connector-woocommerce')
+        );
+        echo '<p class="description">';
+        esc_html_e('Disabled by default. Turn it on to display the notice at checkout. Customer checks remain active.', 'uvb-connector-woocommerce');
+        echo '</p>';
+        echo '<p class="description">';
+        esc_html_e('The notice automatically uses your WordPress privacy policy page and WooCommerce email contact settings.', 'uvb-connector-woocommerce');
+        echo '</p>';
     }
 
     public function sandboxModeCallback()

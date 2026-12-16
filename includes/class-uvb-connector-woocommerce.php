@@ -44,6 +44,7 @@ class UVBConnectorWooCommerce {
 		require_once plugin_dir_path( __DIR__ ) . 'admin/class-uvb-connector-woocommerce-settings.php';
 
 		require_once plugin_dir_path( __DIR__ ) . 'public/class-uvb-connector-woocommerce-public.php';
+		require_once plugin_dir_path( __DIR__ ) . 'public/class-uvb-connector-woocommerce-checkout-notice.php';
 
 		$this->loader = new UVBConnectorWooCommerce_Loader();
 
@@ -107,6 +108,14 @@ class UVBConnectorWooCommerce {
 
 	private function definePublicHooks() {
 		$plugin_public = new UVBConnectorWooCommerce_Public( $this->getPluginName(), $this->getVersion(), $this->getApi() );
+		$checkoutNotice = new UVBConnectorWooCommerce_Checkout_Notice($this->getVersion());
+
+		$this->loader->addAction('wp_enqueue_scripts', $checkoutNotice, 'enqueueAssets');
+		$this->loader->addAction('uvb_connector_woocommerce_checkout_notice', $checkoutNotice, 'render');
+		$this->loader->addFilter('woocommerce_form_field', $checkoutNotice, 'appendToEmailField', 10, 2);
+		$this->loader->addAction('woocommerce_after_checkout_billing_form', $checkoutNotice, 'renderAutomatically', 5);
+		$this->loader->addAction('before_woocommerce_pay_form', $checkoutNotice, 'renderAutomatically', 5);
+		$this->loader->addAction('woocommerce_blocks_enqueue_checkout_block_scripts_before', $checkoutNotice, 'enqueueBlockAssets');
 
 		$this->loader->addAction( 'wp_enqueue_scripts', $plugin_public, 'enqueueScripts' );
 		$this->loader->addAction( 'woocommerce_blocks_loaded', $plugin_public, 'registerStoreApiUpdateCallback' );

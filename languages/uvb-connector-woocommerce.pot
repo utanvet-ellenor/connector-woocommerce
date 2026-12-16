@@ -12,13 +12,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.2.2\n"
 "X-Domain: uvb-connector-woocommerce\n"
+"X-Generator: Poedit 3.2.2\n"
 
 #. Plugin Name of the plugin
 #. Author of the plugin
-#: admin/class-uvb-connector-woocommerce-settings.php:29
-#: admin/class-uvb-connector-woocommerce-settings.php:30
+#: admin/class-uvb-connector-woocommerce-settings.php:19
+#: admin/class-uvb-connector-woocommerce-settings.php:20
 msgid "ProteCOD"
 msgstr ""
 
@@ -31,11 +31,11 @@ msgstr ""
 msgid "🚨 Kiszállításokat szűrünk és védünk."
 msgstr ""
 
-#: admin/class-uvb-connector-woocommerce-settings.php:49
+#: admin/class-uvb-connector-woocommerce-settings.php:36
 msgid "ProteCOD Settings"
 msgstr ""
 
-#: admin/class-uvb-connector-woocommerce-admin.php:114
+#: admin/class-uvb-connector-woocommerce-admin.php:46
 msgid "ProteCOD status"
 msgstr ""
 
@@ -47,92 +47,100 @@ msgstr ""
 msgid "ProteCOD API connection recovered."
 msgstr ""
 
-#: public/class-uvb-connector-woocommerce-public.php:99
+#: public/class-uvb-connector-woocommerce-public.php:54
 msgid "[ProteCOD] Checking..."
 msgstr ""
 
-#: public/class-uvb-connector-woocommerce-public.php:100
+#: public/class-uvb-connector-woocommerce-public.php:55
 msgid "[ProteCOD] Done!"
 msgstr ""
 
-#: admin/class-uvb-connector-woocommerce-settings.php:68
+#: admin/class-uvb-connector-woocommerce-settings.php:59
 msgid "API settings"
 msgstr ""
 
-#: admin/class-uvb-connector-woocommerce-settings.php:75
+#: admin/class-uvb-connector-woocommerce-settings.php:66
 msgid "Sandbox mode"
 msgstr ""
 
-#: admin/class-uvb-connector-woocommerce-settings.php:83
+#: admin/class-uvb-connector-woocommerce-settings.php:74
 msgid "Public API Key"
 msgstr ""
 
-#: admin/class-uvb-connector-woocommerce-settings.php:91
+#: admin/class-uvb-connector-woocommerce-settings.php:82
 msgid "Private API Key"
 msgstr ""
 
-#: admin/class-uvb-connector-woocommerce-settings.php:99
+#: admin/class-uvb-connector-woocommerce-settings.php:90
 msgid "Reputation threshold"
 msgstr ""
 
-#: admin/class-uvb-connector-woocommerce-settings.php:107
+#: admin/class-uvb-connector-woocommerce-settings.php:98
 msgid "Payment methods to hide"
 msgstr ""
 
-#: admin/class-uvb-connector-woocommerce-settings.php:115
+#: admin/class-uvb-connector-woocommerce-settings.php:225
 msgid "These payment methods are hidden if the customer has failed the check."
 msgstr ""
 
-#: admin/class-uvb-connector-woocommerce-settings.php:115
+#: admin/class-uvb-connector-woocommerce-settings.php:106
 msgid "Fallback payment methods"
 msgstr ""
 
-#: admin/class-uvb-connector-woocommerce-settings.php:115
-msgid "These payment methods are shown only if the customer has failed the check."
+#: admin/class-uvb-connector-woocommerce-settings.php:233
+msgid ""
+"These payment methods are shown only if the customer has failed the check."
 msgstr ""
 
-#: public/class-uvb-connector-woocommerce-public.php:164
-#: public/class-uvb-connector-woocommerce-public.php:198
-msgid "The selected payment method is not available. Please choose another one."
+#: public/class-uvb-connector-woocommerce-public.php:256
+msgid ""
+"The selected payment method is not available. Please choose another one."
 msgstr ""
 
-#: admin/class-uvb-connector-woocommerce-settings.php:159
+#: admin/class-uvb-connector-woocommerce-settings.php:157
 msgid "Enter your API keys and set your preferences. "
 msgstr ""
 
-#: admin/class-uvb-connector-woocommerce-settings.php:182
-msgid "<p><em>Depending on this setting the plugin will use the production or sandbox environment of ProteCOD. <strong>Please make sure this is set up correctly.</strong></em></p>"
+#: admin/class-uvb-connector-woocommerce-settings.php:186
+msgid ""
+"<p><em>Depending on this setting the plugin will use the production or "
+"sandbox environment of ProteCOD. <strong>Please make sure this is set up "
+"correctly.</strong></em></p>"
 msgstr ""
 
-#: admin/class-uvb-connector-woocommerce-settings.php:217
-msgid "<p><em>Calculated with the following formula: <code>(good-bad) / all</code>, so a 0.5 reputation can mean 6 successful and 2 rejected deliveries.</em></p>"
+#: admin/class-uvb-connector-woocommerce-settings.php:218
+msgid ""
+"<p><em>Calculated with the following formula: <code>(good-bad) / all</code>,"
+" so a 0.5 reputation can mean 6 successful and 2 rejected "
+"deliveries.</em></p>"
 msgstr ""
 
-#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:28
+#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:10
 msgid "Refused delivery"
 msgstr ""
 
-#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:29
+#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:11
 msgid "This email is sent to customers when a delivery is marked as refused."
 msgstr ""
 
-#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:64
+#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:36
 msgid "[{site_title}]: Delivery for order #{order_number} was refused"
 msgstr ""
 
-#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:73
+#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:40
 msgid "Refused delivery: #{order_number}"
 msgstr ""
 
-#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:82
+#: includes/emails/class-uvb-connector-woocommerce-email-customer-uvb-flagged.php:44
 msgid "Please contact us to resolve this matter."
 msgstr ""
 
 #. translators: %s: Order number.
-#: templates/emails/customer-uvb-flagged.php:25
-#: templates/emails/plain/customer-uvb-flagged.php:21
+#: templates/emails/customer-uvb-flagged.php:17
+#: templates/emails/plain/customer-uvb-flagged.php:16
 #, php-format
-msgid "The delivery of order #%s was recorded as refused in the ProteCOD system."
+msgid ""
+"The delivery of order #%s was recorded as refused in the ProteCOD system."
 msgstr ""
 
 #: Possible value of reason
@@ -140,8 +148,12 @@ msgid "Test hash was used."
 msgstr "Test hash was used."
 
 #: Possible value of reason
-msgid "Run out of request quota for current billing period, upgrade your subscription to resolve!"
-msgstr "Run out of request quota for current billing period, upgrade your subscription to resolve!"
+msgid ""
+"Run out of request quota for current billing period, upgrade your "
+"subscription to resolve!"
+msgstr ""
+"Run out of request quota for current billing period, upgrade your "
+"subscription to resolve!"
 
 #: Possible value of reason
 msgid "Active exception found for this hash in your account."
@@ -166,3 +178,199 @@ msgstr "Total rate did not meet the minimum threshold set."
 #: Possible value of reason
 msgid "Signals found, checks passed."
 msgstr "Signals found, checks passed."
+
+#: templates/checkout-notice.php:22
+msgid "Cash on delivery and your data"
+msgstr ""
+
+#: templates/checkout-notice.php:23
+msgid "Close information"
+msgstr ""
+
+#: templates/checkout-notice.php:51
+msgid "The links open in a new tab, so you can continue your order here."
+msgstr ""
+
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:137
+msgid "Our shop’s privacy notice"
+msgstr ""
+
+#. translators: %s: service brand name.
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:142
+#, php-format
+msgid "%s privacy notice"
+msgstr ""
+
+#. translators: %s: service brand name.
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:147
+#, php-format
+msgid "%s privacy center"
+msgstr ""
+
+#: admin/class-uvb-connector-woocommerce-settings.php:114
+msgid "Checkout privacy notice"
+msgstr ""
+
+#: templates/checkout-notice.php:16
+msgid "Details"
+msgstr ""
+
+#: admin/class-uvb-connector-woocommerce-settings.php:121
+msgid "Display notice"
+msgstr ""
+
+#: admin/class-uvb-connector-woocommerce-settings.php:166
+msgid "Show the privacy badge at checkout"
+msgstr ""
+
+#: admin/class-uvb-connector-woocommerce-settings.php:169
+msgid ""
+"Disabled by default. Turn it on to display the notice at checkout. Customer "
+"checks remain active."
+msgstr ""
+
+#: templates/checkout-notice.php:13
+msgid ""
+"Cash on delivery availability is assessed automatically using parcel "
+"collection reports from partner shops."
+msgstr ""
+
+#: templates/checkout-notice.php:25
+msgid ""
+"Before you place your order, we send your email address and, when available,"
+" your phone number, country code, postal code and the two address lines of "
+"your delivery address to ProteCOD, operated by Utánvét Ellenőr Kft. If you "
+"use your billing address for delivery, we use those address details. Your "
+"name, city and payment card details are not part of this check."
+msgstr ""
+
+#: templates/checkout-notice.php:27
+msgid ""
+"The service uses reports of collected and uncollected parcels from this and "
+"other partner shops. This automated assessment is profiling. The following "
+"results help our shop determine the available payment methods:"
+msgstr ""
+
+#: templates/checkout-notice.php:29
+msgid "Collected parcels"
+msgstr ""
+
+#: templates/checkout-notice.php:30
+msgid "The number of reported successful deliveries."
+msgstr ""
+
+#: templates/checkout-notice.php:31
+msgid "Uncollected parcels"
+msgstr ""
+
+#: templates/checkout-notice.php:32
+msgid "The number of reported unsuccessful deliveries."
+msgstr ""
+
+#: templates/checkout-notice.php:33
+msgid "Calculated reliability"
+msgstr ""
+
+#: templates/checkout-notice.php:34
+msgid ""
+"A value between −1 and +1: collected parcels minus uncollected parcels, "
+"divided by all reported parcels. A higher value means a higher share of "
+"successful collections."
+msgstr ""
+
+#: templates/checkout-notice.php:35
+msgid "Restriction recommendation"
+msgstr ""
+
+#: templates/checkout-notice.php:36
+msgid ""
+"A yes/no result indicating whether cash on delivery should be restricted "
+"under the assessment rules and the threshold set by our shop. Our shop "
+"decides which payment methods to offer."
+msgstr ""
+
+#: templates/checkout-notice.php:37
+msgid "Reason for the result"
+msgstr ""
+
+#: templates/checkout-notice.php:38
+msgid ""
+"Explains the assessment or a technical result, such as a score below the "
+"threshold, no previous reports or an email address check. No history or a "
+"technical failure does not mean an uncollected parcel."
+msgstr ""
+
+#: templates/checkout-notice.php:40
+msgid ""
+"Depending on this result and our payment terms, cash on delivery may be "
+"unavailable; you can continue with another available payment method. This is"
+" not a creditworthiness assessment and does not by itself establish "
+"misconduct."
+msgstr ""
+
+#: templates/checkout-notice.php:41
+msgid ""
+"Our shop operator, identified in our linked privacy notice, and Utánvét "
+"Ellenőr Kft. act as joint controllers for this processing."
+msgstr ""
+
+#: templates/checkout-notice.php:42
+msgid ""
+"Under the joint controllership arrangement, our shop informs you, supplies "
+"the checkout and delivery outcome data, sets its payment rules and handles "
+"requests for a human review of its decision. Utánvét Ellenőr Kft. operates "
+"the central database, calculates the assessment and investigates or corrects"
+" the data it holds. We cooperate in handling requests; you may exercise your"
+" data protection rights with either controller."
+msgstr ""
+
+#: templates/checkout-notice.php:43
+msgid ""
+"The legal basis is our legitimate interest in reducing the costs and risks "
+"of uncollected cash on delivery parcels. You can object to this processing, "
+"request correction of inaccurate data and ask for a human review of the "
+"assessment or payment restriction."
+msgstr ""
+
+#: templates/checkout-notice.php:44
+msgid ""
+"To request a human review, contact our customer service using the link "
+"below. Include the email address used at checkout, your order number if you "
+"have one, and explain what you dispute. A member of staff with authority to "
+"change the decision will review your circumstances."
+msgstr ""
+
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:132
+msgid "Customer service: request a human review"
+msgstr ""
+
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:133
+msgid "Customer service contact details in our privacy notice"
+msgstr ""
+
+#: admin/class-uvb-connector-woocommerce-settings.php:192
+msgid ""
+"<p><span style=\"background: linear-gradient(to bottom right, #d20087, "
+"#79098f, #0c024a); color: white; font-weight: bold; display: inline-block; "
+"padding: 0.25rem 0.75rem; border-radius: 4px;\">SANDBOX</span></p>"
+msgstr ""
+
+#: uvb-connector-woocommerce.php:42
+msgid "Settings"
+msgstr ""
+
+#: public/class-uvb-connector-woocommerce-public.php:196
+msgid "Invalid payment method."
+msgstr ""
+
+#: templates/checkout-notice.php:26
+msgid ""
+"After delivery, we also report whether the parcel was collected, together "
+"with the order identifier and the customer and address details listed above."
+msgstr ""
+
+#: admin/class-uvb-connector-woocommerce-settings.php:172
+msgid ""
+"The notice automatically uses your WordPress privacy policy page and "
+"WooCommerce email contact settings."
+msgstr ""
