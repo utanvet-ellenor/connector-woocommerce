@@ -1,7 +1,7 @@
 === Utánvét Ellenőr | ProteCOD ===
 Contributors: ottoradics
 Tags: cash on delivery,check,filter,utánvét,ellenőr,büntetés,protecod,szűrés
-Tested up to: 7.0.2
+Tested up to: 7.2.0
 Requires PHP: 8.1
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl.html
