@@ -30,7 +30,8 @@ function uvbTestPublicHooks() {
     foreach ($GLOBALS['wp_filter'] as $hook => $filter) {
         foreach ($filter->callbacks as $priority => $callbacks) {
             foreach ($callbacks as $callback) {
-                if (!is_array($callback['function']) || !$callback['function'][0] instanceof UVBConnectorWooCommerce_Public) {
+                if (!is_array($callback['function']) || !($callback['function'][0] instanceof UVBConnectorWooCommerce_Public
+                    || $callback['function'][0] instanceof UVBConnectorWooCommerce_Checkout_Notice)) {
                     continue;
                 }
 

@@ -24,6 +24,7 @@ namespace {
     require __DIR__ . '/checkout/helpers.php';
     require __DIR__ . '/checkout/fixture.php';
     require __DIR__ . '/checkout/scenarios.php';
+    require __DIR__ . '/checkout/notice.php';
 
     add_filter('pre_wp_mail', '__return_true');
     add_filter('pre_transient_uvb_connector_api_log_' . hash('sha256', 'request:empty_response'), '__return_true');
@@ -44,6 +45,7 @@ namespace {
     });
 
     $scenarios = [
+        'CheckoutNotice' => true,
         'ExplicitPaymentRetries' => false,
         'SavedResultPreservation' => false,
         'AddressSelection' => false,
