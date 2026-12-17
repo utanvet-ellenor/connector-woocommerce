@@ -191,33 +191,29 @@ msgstr "A vásárló reputációja nem érte el a beállított küszöbértéket
 msgid "Signals found, checks passed."
 msgstr "Ellenőrzés sikeres, rendben."
 
-#: templates/checkout-notice.php:22
+#: templates/checkout-notice.php:21
 msgid "Cash on delivery and your data"
 msgstr "Utánvétes fizetés és adatkezelés"
 
-#: templates/checkout-notice.php:23
+#: templates/checkout-notice.php:22
 msgid "Close information"
 msgstr "Tájékoztató bezárása"
 
-#: templates/checkout-notice.php:51
-msgid "The links open in a new tab, so you can continue your order here."
-msgstr "A linkek új lapon nyílnak meg, így itt folytathatod a rendelést."
-
-#: public/class-uvb-connector-woocommerce-checkout-notice.php:137
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:130
 msgid "Our shop’s privacy notice"
 msgstr "Webáruházunk adatkezelési tájékoztatója"
 
 #. translators: %s: service brand name.
-#: public/class-uvb-connector-woocommerce-checkout-notice.php:142
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:139
 #, php-format
 msgid "%s privacy notice"
-msgstr "%s adatkezelési tájékoztató"
+msgstr "%s adatkezelési tájékoztatója"
 
 #. translators: %s: service brand name.
-#: public/class-uvb-connector-woocommerce-checkout-notice.php:147
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:144
 #, php-format
 msgid "%s privacy center"
-msgstr "%s adatvédelmi központ"
+msgstr "%s adatvédelmi központja"
 
 #: admin/class-uvb-connector-woocommerce-settings.php:114
 msgid "Checkout privacy notice"
@@ -251,170 +247,6 @@ msgstr ""
 "Az utánvét elérhetőségét a csatlakozott webáruházak korábbi csomagátvételi "
 "visszajelzései alapján, automatizáltan értékeljük."
 
-#: templates/checkout-notice.php:25
-msgid ""
-"Before you place your order, we send your email address and, when available,"
-" your phone number, country code, postal code and the two address lines of "
-"your delivery address to ProteCOD, operated by Utánvét Ellenőr Kft. If you "
-"use your billing address for delivery, we use those address details. Your "
-"name, city and payment card details are not part of this check."
-msgstr ""
-"Már a rendelés leadása előtt továbbítjuk az e-mail-címedet, valamint a "
-"rendelkezésre álló telefonszámot, országkódot, irányítószámot és a "
-"szállítási cím két címmezőjét az Utánvét Ellenőr Kft. által üzemeltetett "
-"Utánvét Ellenőrnek. Ha a számlázási címedre kéred a csomagot, az ott "
-"megadott címadatokat használjuk. A nevedet, a település nevét és a "
-"bankkártyaadataidat ez az ellenőrzés nem továbbítja."
-
-#: templates/checkout-notice.php:27
-msgid ""
-"The service uses reports of collected and uncollected parcels from this and "
-"other partner shops. This automated assessment is profiling. The following "
-"results help our shop determine the available payment methods:"
-msgstr ""
-"A szolgáltatás az itt és más csatlakozott webáruházakban átvett és át nem "
-"vett csomagokról kapott visszajelzéseket használja. Ez az automatizált "
-"értékelés profilalkotásnak minősül. Az alábbi eredmények segítik "
-"webáruházunkat a fizetési módok meghatározásában:"
-
-#: templates/checkout-notice.php:29
-msgid "Collected parcels"
-msgstr "Átvett csomagok"
-
-#: templates/checkout-notice.php:30
-msgid "The number of reported successful deliveries."
-msgstr "A visszajelzésekben szereplő sikeres csomagátvételek száma."
-
-#: templates/checkout-notice.php:31
-msgid "Uncollected parcels"
-msgstr "Át nem vett csomagok"
-
-#: templates/checkout-notice.php:32
-msgid "The number of reported unsuccessful deliveries."
-msgstr "A visszajelzésekben szereplő sikertelen csomagátvételek száma."
-
-#: templates/checkout-notice.php:33
-msgid "Calculated reliability"
-msgstr "Számított megbízhatóság"
-
-#: templates/checkout-notice.php:34
-msgid ""
-"A value between −1 and +1: collected parcels minus uncollected parcels, "
-"divided by all reported parcels. A higher value means a higher share of "
-"successful collections."
-msgstr ""
-"−1 és +1 közötti érték: az átvett csomagok számából kivonjuk az át nem vett "
-"csomagok számát, majd elosztjuk az összes visszajelzett csomag számával. A "
-"magasabb érték nagyobb átvételi arányt jelent."
-
-#: templates/checkout-notice.php:35
-msgid "Restriction recommendation"
-msgstr "Korlátozási javaslat"
-
-#: templates/checkout-notice.php:36
-msgid ""
-"A yes/no result indicating whether cash on delivery should be restricted "
-"under the assessment rules and the threshold set by our shop. Our shop "
-"decides which payment methods to offer."
-msgstr ""
-"Igen/nem jelzés arról, hogy az ellenőrzési feltételek és a webáruházunk "
-"által megadott küszöbérték alapján javasolt-e az utánvét korlátozása. Az "
-"elérhető fizetési módokról webáruházunk dönt."
-
-#: templates/checkout-notice.php:37
-msgid "Reason for the result"
-msgstr "Az eredmény indoka"
-
-#: templates/checkout-notice.php:38
-msgid ""
-"Explains the assessment or a technical result, such as a score below the "
-"threshold, no previous reports or an email address check. No history or a "
-"technical failure does not mean an uncollected parcel."
-msgstr ""
-"Megmagyarázza az értékelést vagy a technikai eredményt: például a "
-"küszöbérték alatti pontszámot, a korábbi visszajelzések hiányát vagy az "
-"e-mail-cím ellenőrzését. Az előzmények hiánya és a technikai hiba nem jelent"
-" át nem vett csomagot."
-
-#: templates/checkout-notice.php:40
-msgid ""
-"Depending on this result and our payment terms, cash on delivery may be "
-"unavailable; you can continue with another available payment method. This is"
-" not a creditworthiness assessment and does not by itself establish "
-"misconduct."
-msgstr ""
-"Az eredmény és fizetési feltételeink alapján előfordulhat, hogy az utánvét "
-"nem lesz választható; a rendelést más elérhető fizetési móddal folytathatod."
-" Az értékelés nem hitelképességi vizsgálat, és önmagában nem bizonyít "
-"felróható magatartást."
-
-#: templates/checkout-notice.php:41
-msgid ""
-"Our shop operator, identified in our linked privacy notice, and Utánvét "
-"Ellenőr Kft. act as joint controllers for this processing."
-msgstr ""
-"Ebben az adatkezelésben webáruházunk üzemeltetője és az Utánvét Ellenőr Kft."
-" közös adatkezelőként vesz részt. Az üzemeltető pontos adatait webáruházunk "
-"alább hivatkozott adatkezelési tájékoztatójában találod."
-
-#: templates/checkout-notice.php:42
-msgid ""
-"Under the joint controllership arrangement, our shop informs you, supplies "
-"the checkout and delivery outcome data, sets its payment rules and handles "
-"requests for a human review of its decision. Utánvét Ellenőr Kft. operates "
-"the central database, calculates the assessment and investigates or corrects"
-" the data it holds. We cooperate in handling requests; you may exercise your"
-" data protection rights with either controller."
-msgstr ""
-"A közös adatkezelői megállapodás szerint webáruházunk tájékoztat téged, "
-"továbbítja a vásárlási és csomagátvételi adatokat, meghatározza a fizetési "
-"feltételeit, és elvégzi a saját döntésének kért emberi felülvizsgálatát. Az "
-"Utánvét Ellenőr Kft. működteti a központi adatbázist, elkészíti az "
-"értékelést, valamint kivizsgálja és szükség esetén helyesbíti az általa "
-"kezelt adatokat. A kérelmek intézésében együttműködünk; adatvédelmi jogaidat"
-" bármelyik adatkezelőnél gyakorolhatod."
-
-#: templates/checkout-notice.php:43
-msgid ""
-"The legal basis is our legitimate interest in reducing the costs and risks "
-"of uncollected cash on delivery parcels. You can object to this processing, "
-"request correction of inaccurate data and ask for a human review of the "
-"assessment or payment restriction."
-msgstr ""
-"Az adatkezelés jogalapja az át nem vett utánvétes csomagokból eredő "
-"költségek és kockázatok csökkentéséhez fűződő jogos érdekünk. Tiltakozhatsz "
-"az adatkezelés ellen, kérheted a pontatlan adatok helyesbítését, valamint az"
-" értékelés vagy a fizetési korlátozás emberi felülvizsgálatát."
-
-#: templates/checkout-notice.php:44
-msgid ""
-"To request a human review, contact our customer service using the link "
-"below. Include the email address used at checkout, your order number if you "
-"have one, and explain what you dispute. A member of staff with authority to "
-"change the decision will review your circumstances."
-msgstr ""
-"Emberi felülvizsgálatot az alábbi ügyfélszolgálati elérhetőségen kérhetsz. "
-"Add meg a vásárlásnál használt e-mail-címedet, a rendelés számát, ha már "
-"van, és írd le, mit vitatsz. A körülményeidet olyan munkatárs vizsgálja meg,"
-" aki jogosult a döntés módosítására."
-
-#: public/class-uvb-connector-woocommerce-checkout-notice.php:132
-msgid "Customer service: request a human review"
-msgstr "Ügyfélszolgálat: emberi felülvizsgálat kérése"
-
-#: public/class-uvb-connector-woocommerce-checkout-notice.php:133
-msgid "Customer service contact details in our privacy notice"
-msgstr "Ügyfélszolgálati elérhetőségek az adatkezelési tájékoztatónkban"
-
-#: templates/checkout-notice.php:26
-msgid ""
-"After delivery, we also report whether the parcel was collected, together "
-"with the order identifier and the customer and address details listed above."
-msgstr ""
-"A kézbesítés után a csomag átvételéről vagy át nem vételéről is "
-"visszajelzést küldünk, a rendelés azonosítójával és a fent felsorolt "
-"vásárlói és címadatokkal együtt."
-
 #: admin/class-uvb-connector-woocommerce-settings.php:172
 msgid ""
 "The notice automatically uses your WordPress privacy policy page and "
@@ -422,3 +254,137 @@ msgid ""
 msgstr ""
 "A tájékoztató automatikusan a WordPressben megadott adatkezelési oldalt és a"
 " WooCommerce e-mail-beállításait használja."
+
+#: templates/checkout-notice.php:24
+msgid ""
+"Our shop uses ProteCOD to reduce the risks associated with cash on delivery."
+" Before you place your order, we send Utánvét Ellenőr Kft. your email "
+"address and, when available, your phone number, country code, postal code "
+"and the two address lines of your shipping (billing) address. After "
+"delivery, we also report whether the parcel was collected, together with the"
+" order identifier and the data listed above."
+msgstr ""
+"Webáruházunk az utánvétes fizetés kockázatainak csökkentése érdekében az "
+"Utánvét Ellenőr szolgáltatását használja. Már a rendelés leadása előtt "
+"továbbítjuk az Utánvét Ellenőr Kft. részére az e-mail-címedet, valamint a "
+"rendelkezésre álló telefonszámot, országkódot, irányítószámot és a "
+"szállítási (számlázási) cím két címmezőjét. A kézbesítést követően a csomag "
+"átvételéről vagy át nem vételéről is visszajelzést küldünk, a rendelés "
+"azonosítójával és a fenti adatokkal együtt."
+
+#: templates/checkout-notice.php:25
+msgid ""
+"The service performs an automated assessment based on reports from partner "
+"shops. This constitutes profiling. The assessment includes the following "
+"information:"
+msgstr ""
+"A szolgáltatás a csatlakozott webáruházak visszajelzései alapján "
+"automatizált értékelést végez, amely profilalkotásnak minősül. Az értékelés "
+"az alábbi információkat tartalmazza:"
+
+#: templates/checkout-notice.php:27
+msgid "Collected parcels:"
+msgstr "Átvett csomagok:"
+
+#: templates/checkout-notice.php:28
+msgid "The number of successful parcel collections."
+msgstr "a sikeres csomagátvételek száma."
+
+#: templates/checkout-notice.php:29
+msgid "Uncollected parcels:"
+msgstr "Át nem vett csomagok:"
+
+#: templates/checkout-notice.php:30
+msgid "The number of unsuccessful parcel collections."
+msgstr "a sikertelen csomagátvételek száma."
+
+#: templates/checkout-notice.php:31
+msgid "Reliability score:"
+msgstr "Megbízhatósági érték:"
+
+#: templates/checkout-notice.php:32
+msgid ""
+"The difference between the number of collected and uncollected parcels, "
+"divided by the total number of reported parcels, expressed as a value "
+"between −1 and +1."
+msgstr ""
+"az átvett és át nem vett csomagok különbségének az összes visszajelzett "
+"csomaghoz viszonyított aránya, −1 és +1 közötti értékben."
+
+#: templates/checkout-notice.php:33
+msgid "Restriction recommendation:"
+msgstr "Korlátozási javaslat:"
+
+#: templates/checkout-notice.php:34
+msgid "A yes/no indication of whether cash on delivery should be restricted."
+msgstr "az utánvétes fizetés korlátozására vonatkozó igen/nem jelzés."
+
+#: templates/checkout-notice.php:35
+msgid "Reason for the result:"
+msgstr "Az eredmény indoka:"
+
+#: templates/checkout-notice.php:36
+msgid ""
+"For example, a score below the threshold, the absence of previous reports or"
+" the result of an email address check."
+msgstr ""
+"például a küszöbérték alatti pontszám, az előzmények hiánya vagy az e-mail-"
+"cím ellenőrzésének eredménye."
+
+#: templates/checkout-notice.php:38
+msgid ""
+"A lack of previous reports or a technical error does not count as an "
+"unsuccessful parcel collection."
+msgstr ""
+"Az előzmények hiánya vagy a technikai hiba nem minősül sikertelen "
+"csomagátvételnek."
+
+#: templates/checkout-notice.php:39
+msgid ""
+"Based on the assessment and our shop’s payment terms, cash on delivery may "
+"be unavailable. You can continue your order with another available payment "
+"method. Our shop decides which payment methods to offer."
+msgstr ""
+"Az értékelés és webáruházunk fizetési feltételei alapján előfordulhat, hogy "
+"az utánvétes fizetés nem választható. A rendelést más elérhető fizetési "
+"móddal folytathatod. A fizetési lehetőségekről webáruházunk dönt."
+
+#: templates/checkout-notice.php:40
+msgid ""
+"Our shop operator and Utánvét Ellenőr Kft. are joint controllers. Our shop "
+"is responsible for informing customers, transmitting the data and setting "
+"payment terms, while Utánvét Ellenőr Kft. is responsible for carrying out "
+"the assessment and operating the central database. We cooperate in handling "
+"requests from data subjects."
+msgstr ""
+"Webáruházunk üzemeltetője és az Utánvét Ellenőr Kft. közös adatkezelők. "
+"Webáruházunk felel a vásárlók tájékoztatásáért, az adatok továbbításáért és "
+"a fizetési feltételek meghatározásáért, az Utánvét Ellenőr Kft. pedig az "
+"értékelés elkészítéséért és a központi adatbázis működtetéséért. Az "
+"érintetti kérelmek kezelésében együttműködünk."
+
+#: templates/checkout-notice.php:41
+msgid ""
+"The legal basis for processing is our legitimate interest in reducing the "
+"costs and risks arising from uncollected parcels."
+msgstr ""
+"Az adatkezelés jogalapja az át nem vett csomagokból eredő költségek és "
+"kockázatok csökkentéséhez fűződő jogos érdekünk."
+
+#: templates/checkout-notice.php:42
+msgid ""
+"You may exercise your data protection rights with either controller. In "
+"particular, you can object to the processing, request correction of your "
+"data, and ask for a human review of the assessment or payment restriction."
+msgstr ""
+"Adatvédelmi jogaidat bármelyik adatkezelőnél gyakorolhatod, így különösen "
+"tiltakozhatsz az adatkezelés ellen, kérheted adataid helyesbítését, valamint"
+" az értékelés vagy a fizetési korlátozás emberi felülvizsgálatát."
+
+#: templates/checkout-notice.php:43
+msgid "Further information and how to exercise your rights:"
+msgstr "További információk és joggyakorlás:"
+
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:134
+msgid "Customer service – request a human review"
+msgstr "Ügyfélszolgálat – emberi felülvizsgálat kérése"

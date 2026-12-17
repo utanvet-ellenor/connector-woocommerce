@@ -124,17 +124,14 @@ class UVBConnectorWooCommerce_Checkout_Notice
         $isHungarian = strtolower(substr(get_locale(), 0, 2)) === 'hu';
         $brand = $isHungarian ? 'Utánvét Ellenőr' : 'ProteCOD';
         $logoUrl = plugin_dir_url(__FILE__) . 'images/' . ($isHungarian ? 'utanvet-ellenor' : 'protecod') . '.svg';
-        $reviewContactUrl = self::getReviewContactUrl();
         $links = [
-            [
-                'url' => $reviewContactUrl,
-                'label' => str_starts_with($reviewContactUrl, 'mailto:')
-                    ? __('Customer service: request a human review', 'uvb-connector-woocommerce')
-                    : __('Customer service contact details in our privacy notice', 'uvb-connector-woocommerce'),
-            ],
             [
                 'url' => self::getShopPrivacyUrl(),
                 'label' => __('Our shop’s privacy notice', 'uvb-connector-woocommerce'),
+            ],
+            [
+                'url' => self::getReviewContactUrl(),
+                'label' => __('Customer service – request a human review', 'uvb-connector-woocommerce'),
             ],
             [
                 'url' => $isHungarian ? 'https://utanvet-ellenor.hu/adatkezelesi-tajekoztato' : 'https://protecod.com/privacy-policy',

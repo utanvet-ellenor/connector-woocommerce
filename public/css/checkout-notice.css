@@ -147,12 +147,20 @@
     margin: 0 0 16px;
 }
 
+.uvb-checkout-notice__categories dt,
+.uvb-checkout-notice__categories dd {
+    display: inline;
+    margin: 0;
+}
+
 .uvb-checkout-notice__categories dt {
     font-weight: 600;
 }
 
-.uvb-checkout-notice__categories dd {
-    margin: 0 0 12px;
+.uvb-checkout-notice__categories dd::after {
+    display: block;
+    margin-bottom: 12px;
+    content: '';
 }
 
 .uvb-checkout-notice .uvb-checkout-notice__links {
@@ -191,10 +199,6 @@
 .uvb-checkout-notice :is(button, a):focus-visible {
     outline: 2px solid #79098f;
     outline-offset: 3px;
-}
-
-.uvb-checkout-notice__panel small {
-    font-size: 12px;
 }
 
 @media (max-width: 600px) {

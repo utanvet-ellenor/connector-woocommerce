@@ -81,7 +81,7 @@ function uvbTestCheckoutNotice(UVBCheckoutTestFixture $fixture): void
                 $fixture->record('The collapsed notice explains the automated assessment: ' . $locale,
                     str_contains($xpath->query('//summary')->item(0)->textContent, $isHungarian ? 'korábbi csomagátvételi visszajelzései' : 'parcel collection reports from partner shops'));
                 $fixture->record('The disclosure explains the payment restriction: ' . $locale,
-                    str_contains($markup, $isHungarian ? 'utánvét nem lesz választható' : 'cash on delivery may be unavailable'));
+                    str_contains($markup, $isHungarian ? 'az utánvétes fizetés nem választható' : 'cash on delivery may be unavailable'));
                 $links = iterator_to_array($xpath->query('//a'));
                 $fixture->record('Both controllers and the privacy center are directly reachable: ' . $locale,
                     count($links) === 4 && $links[0]->getAttribute('href') === $privacyUrl() && $links[1]->getAttribute('href') === $privacyUrl()
