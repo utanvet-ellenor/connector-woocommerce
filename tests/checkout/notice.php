@@ -87,6 +87,51 @@ function uvbTestCheckoutNotice(UVBCheckoutTestFixture $fixture): void
                     count($links) === 4 && $links[0]->getAttribute('href') === $privacyUrl() && $links[1]->getAttribute('href') === $privacyUrl()
                     && $links[2]->getAttribute('href') === ($isHungarian ? 'https://utanvet-ellenor.hu/adatkezelesi-tajekoztato' : 'https://protecod.com/privacy-policy')
                     && $links[3]->getAttribute('href') === ($isHungarian ? 'https://utanvet-ellenor.hu/adatvedelmi-kozpont' : 'https://protecod.com/privacy-center'));
+
+                $originalTexts = [];
+                $filterLocale = null;
+                $customIntro = '<strong>Custom notice & information</strong>';
+                $customCloseLabel = 'Close "information"';
+                $textFilter = static function(array $texts, string $locale) use (&$originalTexts, &$filterLocale, $customIntro, $customCloseLabel): array {
+                    $originalTexts = $texts;
+                    $filterLocale = $locale;
+                    $texts['intro'] = $customIntro;
+                    $texts['closeLabel'] = $customCloseLabel;
+                    $texts['rights'] = 'Custom review instructions';
+                    $texts['shopPrivacyLabel'] = '<em>Shop privacy</em>';
+                    return $texts;
+                };
+                add_filter('uvb_connector_woocommerce_checkout_notice_texts', $textFilter, 10, 2);
+                try {
+                    $customMarkup = $render();
+                    $customDocument = new DOMDocument();
+                    $customDocument->loadHTML('<?xml encoding="utf-8" ?>' . $customMarkup, LIBXML_NOERROR | LIBXML_NOWARNING);
+                    $customXpath = new DOMXPath($customDocument);
+                    $fixture->record('Text overrides receive translated defaults and the storefront locale: ' . $locale,
+                        $filterLocale === $locale && $originalTexts['detailsLabel'] === ($isHungarian ? 'Részletek' : 'Details')
+                        && $originalTexts['servicePrivacyLabel'] === ($isHungarian ? 'Utánvét Ellenőr adatkezelési tájékoztatója' : 'ProteCOD privacy notice'));
+                    $fixture->record('Text overrides preserve unmodified content, link destinations and escaping: ' . $locale,
+                        trim($customXpath->query('//summary//span[@class="uvb-checkout-notice__intro"]')->item(0)->textContent) === $customIntro
+                        && $customXpath->query('//summary//strong')->length === 0
+                        && $customXpath->query('//button')->item(0)->getAttribute('aria-label') === $customCloseLabel
+                        && $customXpath->query('//a')->item(0)->textContent === '<em>Shop privacy</em>'
+                        && $customXpath->query('//a')->item(0)->getAttribute('href') === $privacyUrl()
+                        && $customXpath->query('//a/em')->length === 0
+                        && $customXpath->query('//strong[@id="uvb-checkout-notice-title"]')->item(0)->textContent === $originalTexts['title']
+                        && str_contains($customMarkup, '<p>Custom review instructions</p>'));
+
+                    (new UVBConnectorWooCommerce_Checkout_Notice('test'))->enqueueBlockAssets();
+                    $blockData = wp_scripts()->get_data('uvb-checkout-notice-blocks', 'data');
+                    $blockSettings = json_decode(substr($blockData, strlen('var uvbCheckoutNoticeBlock = '), -1), true);
+                    $fixture->record('Checkout blocks receive the same overridden markup as classic checkout: ' . $locale,
+                        ($blockSettings['markup'] ?? null) === $customMarkup);
+                } finally {
+                    remove_filter('uvb_connector_woocommerce_checkout_notice_texts', $textFilter, 10);
+                    wp_dequeue_style('uvb-checkout-notice');
+                    wp_dequeue_script('uvb-checkout-notice');
+                    wp_dequeue_script('uvb-checkout-notice-blocks');
+                    wp_scripts()->add_data('uvb-checkout-notice-blocks', 'data', '');
+                }
             } finally {
                 if ($switched) {
                     $localeSwitcher->restore_previous_locale();

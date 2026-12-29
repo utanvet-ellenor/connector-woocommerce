@@ -179,26 +179,26 @@ msgstr "Total rate did not meet the minimum threshold set."
 msgid "Signals found, checks passed."
 msgstr "Signals found, checks passed."
 
-#: templates/checkout-notice.php:21
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:123
 msgid "Cash on delivery and your data"
 msgstr ""
 
-#: templates/checkout-notice.php:22
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:124
 msgid "Close information"
 msgstr ""
 
-#: public/class-uvb-connector-woocommerce-checkout-notice.php:130
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:143
 msgid "Our shop’s privacy notice"
 msgstr ""
 
 #. translators: %s: service brand name.
-#: public/class-uvb-connector-woocommerce-checkout-notice.php:139
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:146
 #, php-format
 msgid "%s privacy notice"
 msgstr ""
 
 #. translators: %s: service brand name.
-#: public/class-uvb-connector-woocommerce-checkout-notice.php:144
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:148
 #, php-format
 msgid "%s privacy center"
 msgstr ""
@@ -207,7 +207,7 @@ msgstr ""
 msgid "Checkout privacy notice"
 msgstr ""
 
-#: templates/checkout-notice.php:16
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:122
 msgid "Details"
 msgstr ""
 
@@ -225,7 +225,7 @@ msgid ""
 "checks remain active."
 msgstr ""
 
-#: templates/checkout-notice.php:13
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:121
 msgid ""
 "Cash on delivery availability is assessed automatically using parcel "
 "collection reports from partner shops."
@@ -252,7 +252,7 @@ msgid ""
 "WooCommerce email contact settings."
 msgstr ""
 
-#: templates/checkout-notice.php:24
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:125
 msgid ""
 "Our shop uses ProteCOD to reduce the risks associated with cash on delivery."
 " Before you place your order, we send Utánvét Ellenőr Kft. your email "
@@ -262,72 +262,72 @@ msgid ""
 " order identifier and the data listed above."
 msgstr ""
 
-#: templates/checkout-notice.php:25
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:126
 msgid ""
 "The service performs an automated assessment based on reports from partner "
 "shops. This constitutes profiling. The assessment includes the following "
 "information:"
 msgstr ""
 
-#: templates/checkout-notice.php:27
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:127
 msgid "Collected parcels:"
 msgstr ""
 
-#: templates/checkout-notice.php:28
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:128
 msgid "The number of successful parcel collections."
 msgstr ""
 
-#: templates/checkout-notice.php:29
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:129
 msgid "Uncollected parcels:"
 msgstr ""
 
-#: templates/checkout-notice.php:30
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:130
 msgid "The number of unsuccessful parcel collections."
 msgstr ""
 
-#: templates/checkout-notice.php:31
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:131
 msgid "Reliability score:"
 msgstr ""
 
-#: templates/checkout-notice.php:32
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:132
 msgid ""
 "The difference between the number of collected and uncollected parcels, "
 "divided by the total number of reported parcels, expressed as a value "
 "between −1 and +1."
 msgstr ""
 
-#: templates/checkout-notice.php:33
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:133
 msgid "Restriction recommendation:"
 msgstr ""
 
-#: templates/checkout-notice.php:34
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:134
 msgid "A yes/no indication of whether cash on delivery should be restricted."
 msgstr ""
 
-#: templates/checkout-notice.php:35
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:135
 msgid "Reason for the result:"
 msgstr ""
 
-#: templates/checkout-notice.php:36
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:136
 msgid ""
 "For example, a score below the threshold, the absence of previous reports or"
 " the result of an email address check."
 msgstr ""
 
-#: templates/checkout-notice.php:38
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:137
 msgid ""
 "A lack of previous reports or a technical error does not count as an "
 "unsuccessful parcel collection."
 msgstr ""
 
-#: templates/checkout-notice.php:39
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:138
 msgid ""
 "Based on the assessment and our shop’s payment terms, cash on delivery may "
 "be unavailable. You can continue your order with another available payment "
 "method. Our shop decides which payment methods to offer."
 msgstr ""
 
-#: templates/checkout-notice.php:40
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:139
 msgid ""
 "Our shop operator and Utánvét Ellenőr Kft. are joint controllers. Our shop "
 "is responsible for informing customers, transmitting the data and setting "
@@ -336,23 +336,23 @@ msgid ""
 "requests from data subjects."
 msgstr ""
 
-#: templates/checkout-notice.php:41
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:140
 msgid ""
 "The legal basis for processing is our legitimate interest in reducing the "
 "costs and risks arising from uncollected parcels."
 msgstr ""
 
-#: templates/checkout-notice.php:42
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:141
 msgid ""
 "You may exercise your data protection rights with either controller. In "
 "particular, you can object to the processing, request correction of your "
 "data, and ask for a human review of the assessment or payment restriction."
 msgstr ""
 
-#: templates/checkout-notice.php:43
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:142
 msgid "Further information and how to exercise your rights:"
 msgstr ""
 
-#: public/class-uvb-connector-woocommerce-checkout-notice.php:134
+#: public/class-uvb-connector-woocommerce-checkout-notice.php:144
 msgid "Customer service – request a human review"
 msgstr ""

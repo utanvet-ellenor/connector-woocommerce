@@ -67,6 +67,82 @@ The notice does not request consent or record its display, opening or reading. I
 
 Customer checks keep their existing timing. Prefilled fields can trigger frontend checks after page load, cart checks can precede checkout, native Store API address updates can check customer data, and an older order’s payment page can perform its first check during server rendering. The checkout notice alone therefore does not guarantee prior display on every transmission path.
 
+#### Customizing the notice text
+
+Use the `uvb_connector_woocommerce_checkout_notice_texts` filter in a custom plugin or your child theme's `functions.php` to change individual parts of the notice. It receives the translated text array and the current storefront locale:
+
+```php
+add_filter('uvb_connector_woocommerce_checkout_notice_texts', static function (array $texts, string $locale): array {
+    if (strtolower(substr($locale, 0, 2)) === 'hu') {
+        $texts['detailsLabel'] = 'Adatkezelési részletek';
+    }
+
+    return $texts;
+}, 10, 2);
+```
+
+Change the entries you need and return the complete array. Values must be plain strings: the template escapes HTML and attribute values when rendering. The filter applies to classic checkout, Checkout blocks, manual placement and the order payment form.
+
+Available keys:
+
+| Part of the notice | Keys |
+| --- | --- |
+| Collapsed notice and controls | `intro`, `detailsLabel`, `title`, `closeLabel` |
+| Data sharing and assessment | `dataSharing`, `assessment` |
+| Assessment categories | `collectedLabel`, `collectedDescription`, `uncollectedLabel`, `uncollectedDescription`, `scoreLabel`, `scoreDescription`, `restrictionLabel`, `restrictionDescription`, `reasonLabel`, `reasonDescription` |
+| Explanatory paragraphs | `missingReports`, `paymentRestriction`, `controllers`, `legalBasis`, `rights` |
+| Links | `linksIntro`, `shopPrivacyLabel`, `reviewContactLabel`, `servicePrivacyLabel`, `privacyCenterLabel` |
+
+Link destinations, layout and visibility keep their existing behavior. Entries you leave unchanged receive future translation and content updates; overridden entries need to be maintained in your custom code.
+
+To customize more fields, use this complete callback in place of the short example above. It includes every supported key, using the bundled neutral Hungarian wording as a starting point. Keep only the assignments you want to change; remove the others so those fields continue to receive plugin updates.
+
+```php
+add_filter('uvb_connector_woocommerce_checkout_notice_texts', static function (array $texts, string $locale): array {
+    if (strtolower(substr($locale, 0, 2)) !== 'hu') {
+        return $texts;
+    }
+
+    // Collapsed notice and controls.
+    $texts['intro'] = 'Az utánvét elérhetőségét a csatlakozott webáruházak korábbi csomagátvételi visszajelzései alapján, automatizáltan értékeljük.';
+    $texts['detailsLabel'] = 'Részletek';
+    $texts['title'] = 'Utánvétes fizetés és adatkezelés';
+    $texts['closeLabel'] = 'Tájékoztató bezárása';
+
+    // Data sharing and assessment.
+    $texts['dataSharing'] = 'Webáruházunk az utánvétes fizetés kockázatainak csökkentése érdekében az Utánvét Ellenőr szolgáltatását használja. Már a rendelés leadása előtt továbbítjuk az Utánvét Ellenőr Kft. részére a vásárló e-mail-címét, valamint a rendelkezésre álló telefonszámot, országkódot, irányítószámot és a szállítási (számlázási) cím két címmezőjét. A kézbesítést követően a csomag átvételéről vagy át nem vételéről is visszajelzést küldünk, a rendelés azonosítójával és a fenti adatokkal együtt.';
+    $texts['assessment'] = 'A szolgáltatás a csatlakozott webáruházak visszajelzései alapján automatizált értékelést végez, amely profilalkotásnak minősül. Az értékelés az alábbi információkat tartalmazza:';
+
+    // Assessment categories.
+    $texts['collectedLabel'] = 'Átvett csomagok:';
+    $texts['collectedDescription'] = 'a sikeres csomagátvételek száma.';
+    $texts['uncollectedLabel'] = 'Át nem vett csomagok:';
+    $texts['uncollectedDescription'] = 'a sikertelen csomagátvételek száma.';
+    $texts['scoreLabel'] = 'Megbízhatósági érték:';
+    $texts['scoreDescription'] = 'az átvett és át nem vett csomagok különbségének az összes visszajelzett csomaghoz viszonyított aránya, −1 és +1 közötti értékben.';
+    $texts['restrictionLabel'] = 'Korlátozási javaslat:';
+    $texts['restrictionDescription'] = 'az utánvétes fizetés korlátozására vonatkozó igen/nem jelzés.';
+    $texts['reasonLabel'] = 'Az eredmény indoka:';
+    $texts['reasonDescription'] = 'például a küszöbérték alatti pontszám, az előzmények hiánya vagy az e-mail-cím ellenőrzésének eredménye.';
+
+    // Explanatory paragraphs.
+    $texts['missingReports'] = 'Az előzmények hiánya vagy a technikai hiba nem minősül sikertelen csomagátvételnek.';
+    $texts['paymentRestriction'] = 'Az értékelés és webáruházunk fizetési feltételei alapján előfordulhat, hogy az utánvétes fizetés nem választható. A rendelés más elérhető fizetési móddal folytatható. A fizetési lehetőségekről webáruházunk dönt.';
+    $texts['controllers'] = 'Webáruházunk üzemeltetője és az Utánvét Ellenőr Kft. közös adatkezelők. Webáruházunk felel a vásárlók tájékoztatásáért, az adatok továbbításáért és a fizetési feltételek meghatározásáért, az Utánvét Ellenőr Kft. pedig az értékelés elkészítéséért és a központi adatbázis működtetéséért. Az érintetti kérelmek kezelésében együttműködünk.';
+    $texts['legalBasis'] = 'Az adatkezelés jogalapja az át nem vett csomagokból eredő költségek és kockázatok csökkentéséhez fűződő jogos érdekünk.';
+    $texts['rights'] = 'A vásárló az adatvédelmi jogait bármelyik adatkezelőnél gyakorolhatja, így különösen tiltakozhat az adatkezelés ellen, kérheti adatai helyesbítését, valamint az értékelés vagy a fizetési korlátozás emberi felülvizsgálatát.';
+
+    // Link introduction and labels. Destinations stay unchanged.
+    $texts['linksIntro'] = 'További információk és joggyakorlás:';
+    $texts['shopPrivacyLabel'] = 'Webáruházunk adatkezelési tájékoztatója';
+    $texts['reviewContactLabel'] = 'Ügyfélszolgálat – emberi felülvizsgálat kérése';
+    $texts['servicePrivacyLabel'] = 'Utánvét Ellenőr adatkezelési tájékoztatója';
+    $texts['privacyCenterLabel'] = 'Utánvét Ellenőr adatvédelmi központja';
+
+    return $texts;
+}, 10, 2);
+```
+
 #### Moving the notice in a theme
 
 For a custom position, turn off automatic placement in your child theme’s `functions.php` or a custom plugin:
